@@ -1,0 +1,3 @@
+Run EAT_main.py first to generate log file.
+Run audit_algo_2.py to gather execution graph on CoT verification.
+Run audit_algo_1.py to run zero knowledge proofs over CoT verification.
